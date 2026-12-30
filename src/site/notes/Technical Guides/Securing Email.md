@@ -591,6 +591,7 @@ The final result is a spreadsheet with a summary of all of the reports it collec
 	- [BIMI Record Check - BIMI Lookup Tool - Brand Indicators for Message Identification Tools - MxToolBox](https://mxtoolbox.com/bimi.aspx)
 	- [MTA-STS Lookup - Check domains for Inbound Transport Layer Security (TLS) Enforcement - MxToolbox](https://mxtoolbox.com/mta-sts.aspx)
 - [DMARC Domain Checker - dmarcian](https://dmarcian.com/domain-checker/)
+- [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Free lookup for live DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT records with MX and MTA-STS context, no account required.
 	- dmarcian offers another fabulous record checker with additional tools that break down SPF, DKIM, and DMARC records.
 	- Be warned, however, that it only returns one DKIM key and has trouble finding CNAME records.
 - [Email Tester - Suped](https://www.suped.com/tools/email-tester)
